@@ -210,8 +210,7 @@ Interested Roles:
 # 🏆 Highlights
 
 - 🎓 B.Tech (AI & ML) at **SRM Institute of Science and Technology**
-- 📈 Current CGPA: **9.35**
-- 💼 Secured an **on-campus placement offer** while continuing to prepare for AI engineering opportunities
+- 📈 Current CGPA: **9.33**
 - 🤖 Building real-world AI and machine learning applications
 - 🧠 Regularly solving DSA problems in C++
 - 🚀 Exploring LLMs, RAG pipelines, and Agentic AI
