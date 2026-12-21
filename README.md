@@ -11,7 +11,7 @@
 
 <h3 align="center">I build AI systems that spot trouble and explain what happened.</h3>
 
-<p align="center">B.Tech in Computer Science (AI &amp; ML) · SRM Institute of Science and Technology, Chennai<br>
+<p align="center">B.Tech in Computer Science (AI & ML) · SRM Institute of Science and Technology, Chennai<br>
 Interested in AI engineering, computer vision and backend roles.</p>
 
 ## ✦ Project reels
@@ -55,6 +55,10 @@ On image 8100, blur scored 24.89 dB and the network scored 24.47 dB. [Compare si
 
 ![Python, C++, C#, TypeScript, React, Next.js, Git, PyTorch, TensorFlow, OpenCV, scikit-learn, FastAPI, PostgreSQL and Docker](assets/stack.svg)
 
+```
+
+```
+
 ## 🛸 Flight log
 
 [![My GitHub contribution calendar with an animated flight path between active days](assets/activity.svg)](https://github.com/ka4382?tab=overview)
@@ -62,9 +66,11 @@ On image 8100, blur scored 24.89 dB and the network scored 24.47 dB. [Compare si
 **Latest pushes**
 
 <!-- recent:start -->
+
 - 2026-12-21 · [`AI-Physio-Real-Time-Rehabilitation-Pose-Assessment-System`](https://github.com/ka4382/AI-Physio-Real-Time-Rehabilitation-Pose-Assessment-System)
 - 2026-12-19 · [`equipsense`](https://github.com/ka4382/equipsense)
 - 2026-12-18 · [`dog-breed-classifier`](https://github.com/ka4382/dog-breed-classifier)
+
 <!-- recent:end -->
 
 <p align="center"><a href="https://github.com/ka4382?tab=repositories"><b>Explore all repositories</b></a>　 ·　 <a href="mailto:aljapurkarthik@gmail.com">aljapurkarthik@gmail.com</a></p>
