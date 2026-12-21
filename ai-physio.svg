@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="286" viewBox="0 0 1440 286" role="img" aria-labelledby="title">
+<title id="title">AI-PHYSIO · POSE TRACKING · MediaPipe  /  OpenCV  /  Flask</title>
+<style>text{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-weight:bold}
+.lift{transform:rotate(-22deg);animation:lift 5.6s ease-in-out infinite}.arc{animation:range 5.6s ease-in-out infinite}
+@keyframes lift{0%,100%{transform:rotate(-22deg)}21%,30%{transform:rotate(-59deg)}61%,72%{transform:rotate(56deg)}}
+@keyframes range{0%,100%{stroke-dashoffset:167}21%,30%{stroke-dashoffset:239}61%,72%{stroke-dashoffset:8}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path fill="#ff5009" d="M0 0H1440V286H0Z"/>
+<defs><pattern id="dots" patternUnits="userSpaceOnUse" width="12" height="12"><circle cx="3" cy="3" r="2.7" fill="#aa2805"/><circle cx="9" cy="9" r="2.7" fill="#aa2805"/></pattern></defs>
+<path d="M898 0L765 286H628L760 0ZM957 0L825 286H792L923 0Z" fill="url(#dots)" opacity=".66"/>
+<path d="M917 0H1100L960 286H771ZM1158 0H1530L1400 286H1000Z" fill="#ff7432"/>
+<path d="M1150 0H1440V286H1018Z" fill="url(#dots)" opacity=".75"/>
+<circle cx="1082" cy="142" r="238" fill="#0953e2"/>
+<circle cx="1082" cy="142" r="216" fill="#07142b"/>
+<path d="M1250 0l100 -15M1301 14l124 -15M1352 28l148 -15M1403 42l172 -15M1454 56l196 -15M1250 70l220 -15M1301 84l244 -15M1352 98l100 -15M1403 112l124 -15M1454 126l148 -15M1250 140l172 -15M1301 154l196 -15M1352 168l220 -15M1403 182l244 -15M1454 196l100 -15M1250 210l124 -15M1301 224l148 -15M1352 238l172 -15M1403 252l196 -15M1454 266l220 -15M1250 280l244 -15M1301 294l100 -15" stroke="#fff4e2" stroke-width="3" opacity=".58"/>
+<g transform="translate(1035 150) scale(.65)">
+<path d="M-21 -138A140 140 0 0 1 127 59" stroke="#4878cc" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M-19.6 -139.6L-20.9 -148.5M-9.8 -140.7L-10.5 -149.6M0.0 -141.0L0.0 -150.0M9.8 -140.7L10.5 -149.6M19.6 -139.6L20.9 -148.5M29.3 -137.9L31.2 -146.7M38.9 -135.5L41.3 -144.2M48.2 -132.5L51.3 -141.0M57.3 -128.8L61.0 -137.0M66.2 -124.5L70.4 -132.4M74.7 -119.6L79.5 -127.2M82.9 -114.1L88.2 -121.4M90.6 -108.0L96.4 -114.9M97.9 -101.4L104.2 -107.9M104.8 -94.3L111.5 -100.4M111.1 -86.8L118.2 -92.3M116.9 -78.8L124.4 -83.9M122.1 -70.5L129.9 -75.0M126.7 -61.8L134.8 -65.8M130.7 -52.8L139.1 -56.2M134.1 -43.6L142.7 -46.4M136.8 -34.1L145.5 -36.3M138.9 -24.5L147.7 -26.0M140.2 -14.7L149.2 -15.7M140.9 -4.9L149.9 -5.2M140.9 4.9L149.9 5.2M140.2 14.7L149.2 15.7M138.9 24.5L147.7 26.0M136.8 34.1L145.5 36.3M134.1 43.6L142.7 46.4M130.7 52.8L139.1 56.2M126.7 61.8L134.8 65.8M122.1 70.5L129.9 75.0M116.9 78.8L124.4 83.9M111.1 86.8L118.2 92.3M104.8 94.3L111.5 100.4" stroke="#fff5e0" stroke-width="2"/>
+<path d="M-14 -115A116 116 0 0 1 67 95" stroke="#ff6713" stroke-width="5" fill="none" class="arc" stroke-dasharray="316"/>
+<g stroke="#060f26" stroke-linejoin="round" stroke-width="4">
+<path fill="#0c3578" d="M-134 -250H25L44 -105L11 6L-48 14L-127 -78Z"/>
+<path fill="#fff4e2" d="M-115 -250H20L28 -113L5 -78L4 -53L-42 -5L-98 -82L-132 -142Z"/>
+<path fill="#3f86ef" d="M-138 -251L-75 -97L-63 -108L-86 -187L-57 -93L-46 -88L-41 -50L-15 -39L-43 -2L-113 -88Z"/>
+<path fill="#07142b" d="M-65 -184L-19 -170L-10 -92L-23 -66L-44 -104Z"/>
+<path fill="#ff5407" d="M-50 -154L-30 -148L-23 -99L-31 -110Z" stroke="none"/>
+<path fill="none" stroke-width="2" d="M-102 -200L-69 -117L-74 -130M2 -163L12 -120L-5 -97M-91 -72L-65 -44M-40 -15L-29 -28"/>
+<g class="lift">
+<path fill="#041329" stroke="#4d82dd" d="M-17 -31L62 -47L163 -33L191 -44L218 -15L208 14L146 23L71 36L15 45L-19 34Z"/>
+<path fill="#fff4e2" d="M22 -33L51 -51L104 -46L158 -29L155 -4L91 9L67 26L36 26L13 6Z"/>
+<path fill="#477dcf" d="M33 24H72L93 7L156 -5L158 14L65 34L23 37Z"/>
+<path fill="#ff5407" d="M16 -31L50 -51L105 -47L121 -40L58 -37L39 -22Z"/>
+<path fill="#08172b" d="M62 -19L138 -21L97 -11L65 -11Z"/>
+<path fill="#fff4e2" d="M144 -29L165 -24L168 12L145 17Z"/>
+<path d="M157 -27L161 12M45 10L58 -2H85M67 -36L73 -29L107 -33" fill="none" stroke-width="2"/>
+<g transform="translate(199 -9)">
+<path d="M-18 -29L-1 -40H20L35 -24L32 8L21 28L-18 25L-35 6L-33 -15Z" fill="#fff4e2"/>
+<circle r="48" fill="#fff4e2"/><circle r="41" fill="#ff5507"/><circle r="30" fill="#081937"/><circle r="19" fill="#1766da"/>
+<path d="M-28 -24L-20 -32M24 27L30 20M-33 -17L-29 -22M-11 36L4 37" fill="none" stroke-width="3"/>
+</g>
+<path d="M0 0L199 -9" stroke="#5bf5ff" stroke-width="3.5" stroke-dasharray="8 4"/>
+<circle cx="199" cy="-9" r="10" fill="#fff" stroke="#5bf5ff"/>
+</g>
+<circle r="45" fill="#fff4e2"/><circle r="35" fill="#1b61d9"/><circle r="25" fill="#07142b"/>
+<path d="M-38 -204L0 0" stroke="#5bf5ff" stroke-width="3.5" stroke-dasharray="8 4"/>
+<circle r="11" fill="#fff" stroke="#5bf5ff"/>
+</g></g>
+<g transform="translate(56 35)">
+<path d="M9 0H85L76 34H0Z" fill="#fff4e2"/>
+<text x="42" y="27" fill="#07142b" font-size="29" letter-spacing="2" text-anchor="middle">03</text>
+<text x="107" y="27" fill="#07142b" font-size="30" letter-spacing="3">POSE TRACKING</text>
+</g>
+<g fill="#07142b" fill-rule="evenodd" transform="translate(78.84 92) skewX(-16) scale(0.88000 1.03)"><path transform="translate(0)" d="M-2 100L20 0H62L84 100H55L52 83H30L27 100ZM33 62H49L41 20Z"/><path transform="translate(88)" d="M0 0H27V100H0Z"/><path transform="translate(120)" d="M0 42H45V62H0Z"/><path transform="translate(170)" d="M0 100V0H51Q74 0 74 23V46Q74 69 51 69H27V100ZM27 22V47H40Q47 47 47 40V29Q47 22 40 22Z"/><path transform="translate(249)" d="M0 0H27V38H49V0H76V100H49V62H27V100H0Z"/><path transform="translate(330)" d="M0 0H29L40 38L51 0H80L53 65V100H26V65Z"/><path transform="translate(414)" d="M0 68H27V73Q27 79 33 79H39Q46 79 46 73V70Q46 65 37 62L17 55Q1 49 1 32V22Q1 0 24 0H48Q71 0 71 22V31H45V27Q45 21 38 21H34Q27 21 27 27V30Q27 34 36 37L54 43Q72 49 72 66V78Q72 100 49 100H23Q0 100 0 78Z"/><path transform="translate(491)" d="M0 0H27V100H0Z"/><path transform="translate(523)" d="M0 25Q0 0 25 0H52Q77 0 77 25V75Q77 100 52 100H25Q0 100 0 75ZM27 30V70Q27 77 34 77H43Q50 77 50 70V30Q50 23 43 23H34Q27 23 27 30Z"/></g>
+<text x="55" y="250" fill="#07142b" font-size="29" letter-spacing="1.6">MediaPipe  /  OpenCV  /  Flask</text>
+<g transform="translate(1340 30)">
+<path fill="#07142b" d="M0 0H68V68H0Z"/>
+<path stroke="#fff4e2" stroke-width="7" stroke-linecap="square" fill="none" d="M21 47L48 20M21 20H48V47"/>
+</g>
+</svg>
