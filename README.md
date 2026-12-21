@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.gif" width="100%" alt="Karthik Aljapur · AI engineering, computer vision and agentic systems">
+  <img src="assets/hero.gif" width="100%" alt="Karthik Aljapur · AI engineering, SDE and agentic systems">
 </p>
 
 <p align="center">
